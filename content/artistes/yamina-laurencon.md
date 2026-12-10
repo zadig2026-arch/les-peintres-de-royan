@@ -11,12 +11,14 @@ techniques:
   - acrylique + technique mixte
 site_web: ''
 instagram: ''
-ordre: 5
+ordre: 11
 visible: true
+mise_en_page_galerie: masonry-2
+series_ordre: []
 oeuvres:
-  - titre: Autoportrait
-    image: /images/IMG_6330.jpg
-    annee: ''
-    technique: ''
+  - annee: ''
     dimensions: ''
+    image: /images/IMG_6330.jpg
+    technique: ''
+    titre: Autoportrait
 ---
