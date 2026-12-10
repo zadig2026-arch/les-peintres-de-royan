@@ -8,12 +8,14 @@ techniques:
   - acrylique et huile
 site_web: https://lydial.fr/
 instagram: ''
-ordre: 4
+ordre: 7
 visible: true
+mise_en_page_galerie: masonry-2
+series_ordre: []
 oeuvres:
-  - titre: hiver
-    image: /images/artistes/portraits/lydia-leas.jpg
-    annee: ''
-    technique: ''
+  - annee: ''
     dimensions: ''
+    image: /images/artistes/portraits/lydia-leas.jpg
+    technique: ''
+    titre: hiver
 ---
