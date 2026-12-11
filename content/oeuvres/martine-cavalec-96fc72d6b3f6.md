@@ -1,6 +1,6 @@
 ---
 artiste_slug: martine-cavalec
-titre: Parenthèse bucholique
+titre: Parenthèse bucolique
 slug: oeuvre
 image: /images/1000006982 (1).png
 annee: '2026'
