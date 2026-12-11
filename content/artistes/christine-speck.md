@@ -2,7 +2,7 @@
 nom: Christine Specq
 slug: christine-speck
 role: Membre
-portrait: /images/artistes/christine-speck/portrait.jpg
+portrait: /images/christi jardin 100X 100.jpg
 bio: Christine Specq est membre du collectif Les Peintres de Royan.
 techniques:
   - Peinture contemporaine
